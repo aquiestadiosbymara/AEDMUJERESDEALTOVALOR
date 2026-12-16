@@ -174,7 +174,7 @@ body {
   display: flex;
   align-items: flex-end;
   gap: 35px;
-  margin-top: 42px;
+  margin-top: 55px;
   max-width: 550px;
 }
 
@@ -208,15 +208,15 @@ body {
 .hero-link span {
   font-size: 18px;
 }
-
 .decorative-script {
   position: absolute;
-  bottom: 28px;
+  bottom: 27px;
   left: 12.3%;
   color: var(--vino);
   font-family: var(--script);
-  font-size: 25px;
-  opacity: .85;
+  font-size: 29px;
+  opacity: .9;
+  letter-spacing: 1px;
 }
 
 /* ZONA DE FOTOGRAFÍA */
