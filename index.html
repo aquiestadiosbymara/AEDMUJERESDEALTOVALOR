@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7F1EA">
+  <title>AED · Mujeres de Alto Valor</title>
+  <meta name="description" content="AED Mujeres de Alto Valor. Una mujer de alto valor es la que se identifica como hija de Dios.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AED Mujeres de Alto Valor">
+      <img src="assets/logo-aed-dorado.png" alt="AED">
+      <span class="brand-name">Mujeres de Alto Valor</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#escuela">La escuela</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#oferta">La oferta</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+
+      <div class="hero-copy">
+        <span class="eyebrow">AED · MUJERES DE ALTO VALOR</span>
+
+        <div class="headline">
+          <span class="headline-small">Una mujer</span>
+          <h1>
+            de alto<br>
+            <span class="headline-highlight">valor</span>
+            <span class="headline-italic">es la que</span><br>
+            se identifica<br>
+            como <span class="headline-god">hija de Dios.</span>
+          </h1>
+        </div>
+
+        <div class="hero-bottom">
+          <p>
+            Descubre tu identidad desde el amor de Dios
+            y comienza a vivir desde quien verdaderamente eres.
+          </p>
+          <a class="hero-link" href="#escuela">
+            DESCUBRE AED
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <span class="decorative-script">Identidad · Fe · Propósito</span>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-burgundy"></div>
+        <div class="visual-butter"></div>
+
+        <div class="portrait-frame">
+          <img
+            src="assets/mara-retrato.jpg"
+            alt="Retrato de Mara, fundadora de AED"
+            class="portrait"
+          >
+        </div>
+
+        <span class="portrait-caption">MARA TRIGUERO</span>
+        <span class="visual-number">01</span>
+
+        <div class="sparkle sparkle-one">✳</div>
+        <div class="sparkle sparkle-two">✧</div>
+      </div>
+
+      <span class="side-note">UNA NUEVA MIRADA · UNA NUEVA IDENTIDAD</span>
+
+    </section>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".main-nav");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("is-open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+    });
+  </script>
+
+</body>
+</html>
+
