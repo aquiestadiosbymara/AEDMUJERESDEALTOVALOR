@@ -44,28 +44,28 @@ body {
   z-index: 10;
   background: var(--crema);
 }
-
 .brand {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  flex-direction: row;
+  align-items: center;
   text-decoration: none;
-  gap: 1px;
+  gap: 18px;
 }
 
 .brand img {
-  width: 76px;
-  height: 48px;
+  width: 112px;
+  height: 76px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
 }
 
 .brand-name {
   font-family: var(--script);
-  font-size: 23px;
+  font-size: 32px;
   line-height: 1;
   color: var(--burdeos);
-  margin-left: 3px;
+  margin: 0;
+  white-space: nowrap;
 }
 
 .main-nav {
