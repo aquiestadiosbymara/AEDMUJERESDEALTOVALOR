@@ -947,3 +947,20 @@ body {
     height: 420px;
   }
 }
+
+/* NAVEGACIÓN ENTRE PORTADA Y ESCUELA */
+
+/* Al entrar en la web, Escuela permanece oculta */
+.escuela-intro {
+  display: none;
+}
+
+/* Al pulsar Escuela o Descubre AED, aparece Escuela */
+#escuela:target {
+  display: block;
+}
+
+/* Cuando Escuela está abierta, la portada desaparece */
+body:has(#escuela:target) .hero {
+  display: none;
+}
