@@ -1,1 +1,150 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4A1A17">
+  <title>Escuela AED · Mujeres de Alto Valor</title>
+  <meta name="description" content="AED Mujeres de Alto Valor. Descubre tu identidad desde el amor de Dios.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Volver a AED">
+      <img src="ChatGPT%20Image%2028%20sept%202026,%2010_34_49.png" alt="AED">
+      <span class="brand-name">Mujeres de Alto Valor</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="escuela.html">Escuela</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#preguntas">Preguntas frecuentes</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- INTRODUCCIÓN DE LA ESCUELA AED -->
+
+    <section class="escuela-intro" id="escuela">
+
+      <div class="escuela-intro-inner">
+
+        <div class="escuela-intro-content">
+
+          <img
+            class="escuela-logo"
+            src="ChatGPT%20Image%2028%20sept%202026,%2010_34_49.png"
+            alt="AED"
+          >
+
+          <p class="escuela-question">
+            ¿Estás cansada de sentirte perdida, de vivir desde el miedo
+            y de buscar fuera el amor y la paz que tanto necesitas?
+          </p>
+
+          <div class="escuela-answer">
+            <p>Quizá no necesitas seguir buscando fuera.</p>
+            <p>Quizá necesitas volver a descubrir quién eres
+            desde el amor de Dios.</p>
+          </div>
+
+          <p class="escuela-signature">
+            AED nace para acompañarte en ese camino.
+          </p>
+
+        </div>
+
+        <div class="escuela-intro-image">
+          <img
+            src="Ascenso%20de%20luz%20dorada.png"
+            alt="Alma luminosa en conexión con Dios"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <span class="footer-name">AED</span>
+        <span class="footer-subtitle">Mujeres de Alto Valor</span>
+      </div>
+
+      <div class="footer-social" aria-label="Redes sociales">
+
+        <a href="https://www.instagram.com/maratriguero_/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle class="social-dot" cx="17.5" cy="6.5" r="1"/>
+          </svg>
+        </a>
+
+        <a href="https://www.youtube.com/@Maratriguero" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="4"/>
+            <path class="social-play" d="M10 9 L16 12 L10 15 Z"/>
+          </svg>
+        </a>
+
+        <a href="https://www.tiktok.com/@maratriguero_" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 3v11.2a4 4 0 1 1-3.5-4"/>
+            <path d="M14 3c.5 2.7 2.1 4.2 4.5 4.6"/>
+          </svg>
+        </a>
+
+      </div>
+
+      <nav class="footer-legal" aria-label="Información legal">
+        <a href="#">Aviso legal</a>
+        <span>·</span>
+        <a href="#">Política de privacidad</a>
+        <span>·</span>
+        <a href="#">Condiciones de servicio</a>
+        <span>·</span>
+        <a href="#">Política de cookies</a>
+      </nav>
+
+      <div class="footer-bottom">
+        © 2026 AED. Todos los derechos reservados.
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".main-nav");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("is-open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+    });
+  </script>
+
+</body>
+</html>
+
