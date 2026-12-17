@@ -1826,3 +1826,575 @@ body:has(#escuela:target) .hero {
   }
 }
 
+/* =========================================
+   AED · PÁGINA INDEPENDIENTE DE OFERTA
+========================================= */
+
+.oa-page {
+  width: 100%;
+  overflow: hidden;
+  color: var(--tinta);
+  background: var(--crema);
+}
+
+/* PORTADA DE OFERTA */
+
+.oa-hero {
+  position: relative;
+  padding: 105px 7% 90px;
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(232,195,200,.13), transparent 34%),
+    radial-gradient(ellipse at 88% 82%, rgba(243,227,181,.13), transparent 32%),
+    var(--burdeos);
+}
+
+.oa-eyebrow {
+  margin-bottom: 20px;
+  color: var(--vino);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.oa-hero .oa-eyebrow {
+  color: var(--mantequilla);
+}
+
+.oa-hero h1 {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  color: var(--perla);
+  font-family: var(--sans);
+  font-size: clamp(36px, 4.4vw, 58px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.8px;
+}
+
+.oa-hero-text {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--rosa-luz);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.oa-hero-star {
+  display: block;
+  margin-top: 30px;
+  color: var(--mantequilla);
+  font-size: 26px;
+}
+
+/* CABECERAS DE SECCIÓN */
+
+.oa-section-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.oa-section-heading h2 {
+  margin: 0 0 18px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: clamp(30px, 3.5vw, 43px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.6px;
+}
+
+.oa-section-heading > p:last-child {
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.oa-section-heading .oa-eyebrow {
+  margin-bottom: 20px;
+}
+
+.oa-heading-left {
+  margin-left: 0;
+  text-align: left;
+}
+
+/* FORMACIÓN */
+
+.oa-modules {
+  padding: 100px 7% 110px;
+  background: var(--crema);
+}
+
+.oa-module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 65px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.oa-module {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 18px;
+  padding: 30px 0;
+  border-top: 1px solid var(--nude);
+}
+
+.oa-number {
+  color: var(--rosa);
+  font-family: var(--serif);
+  font-size: 43px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.oa-module h3 {
+  margin-bottom: 10px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.oa-module p {
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+/* PRÁCTICAS Y MEDITACIONES */
+
+.oa-practices {
+  padding: 100px 7%;
+  background: var(--rosa-luz);
+}
+
+.oa-practices-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.oa-practice-list {
+  border-top: 1px solid rgba(74,26,23,.18);
+}
+
+.oa-practice {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 22px;
+  padding: 27px 0;
+  border-bottom: 1px solid rgba(74,26,23,.18);
+}
+
+.oa-duration {
+  color: var(--vino);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+.oa-practice h3 {
+  margin-bottom: 9px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.oa-practice p {
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.oa-meditations {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 65px;
+  align-items: start;
+  margin-top: 85px;
+  padding-top: 65px;
+  border-top: 1px solid rgba(74,26,23,.2);
+}
+
+.oa-meditations h2 {
+  margin-bottom: 16px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: clamp(29px, 3vw, 38px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.oa-meditations > div > p:last-child {
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.oa-meditations ol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 25px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  counter-reset: meditacion;
+}
+
+.oa-meditations li {
+  position: relative;
+  padding: 0 0 13px 27px;
+  border-bottom: 1px solid rgba(74,26,23,.14);
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  counter-increment: meditacion;
+}
+
+.oa-meditations li::before {
+  content: counter(meditacion, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--vino);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* ACOMPAÑAMIENTO */
+
+.oa-support {
+  padding: 105px 7%;
+  background: var(--crema);
+}
+
+.oa-support-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.oa-support-grid article {
+  padding-top: 23px;
+  border-top: 1px solid var(--nude);
+}
+
+.oa-support-star {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--vino);
+  font-size: 25px;
+}
+
+.oa-support-grid h3 {
+  margin-bottom: 13px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.oa-support-grid p {
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.oa-support-note {
+  max-width: 760px;
+  margin: 45px auto 0;
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.9;
+  text-align: center;
+}
+
+/* PLANES Y PRECIOS */
+
+.oa-prices {
+  padding: 100px 7%;
+  background: var(--mantequilla);
+}
+
+.oa-price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.oa-price {
+  padding: 40px 22px;
+  background: var(--perla);
+  border: 1px solid rgba(74,26,23,.12);
+  text-align: center;
+}
+
+.oa-price-period {
+  margin-bottom: 22px;
+  color: var(--vino);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.oa-price h3 {
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: clamp(34px, 3.5vw, 44px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.oa-price > p:last-child {
+  margin-top: 14px;
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.oa-price-note {
+  max-width: 750px;
+  margin: 30px auto 0;
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* ADMISIÓN */
+
+.oa-admission {
+  padding: 100px 7%;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(232,195,200,.12), transparent 35%),
+    radial-gradient(ellipse at 85% 80%, rgba(243,227,181,.12), transparent 34%),
+    var(--burdeos);
+  text-align: center;
+  scroll-margin-top: 25px;
+}
+
+.oa-admission-star {
+  display: block;
+  margin-bottom: 26px;
+  color: var(--mantequilla);
+  font-size: 28px;
+}
+
+.oa-admission .oa-eyebrow {
+  color: var(--mantequilla);
+}
+
+.oa-admission h2 {
+  max-width: 800px;
+  margin: 20px auto 28px;
+  color: var(--perla);
+  font-family: var(--sans);
+  font-size: clamp(32px, 3.8vw, 47px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.oa-admission > p:not(.oa-eyebrow) {
+  max-width: 720px;
+  margin: 0 auto 17px;
+  color: var(--rosa-luz);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+.oa-admission-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+  padding: 18px 27px;
+  border: 1px solid var(--mantequilla);
+  background: var(--mantequilla);
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-decoration: none;
+  transition: all .25s ease;
+}
+
+.oa-admission-button span {
+  font-size: 18px;
+}
+
+.oa-admission-button:hover {
+  background: transparent;
+  color: var(--mantequilla);
+}
+
+.oa-admission-note {
+  margin-top: 20px !important;
+  color: var(--nude) !important;
+  font-size: 11px !important;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+  .oa-support-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+  .oa-module-grid {
+    column-gap: 35px;
+  }
+
+}
+
+/* MÓVIL */
+
+@media (max-width: 620px) {
+
+  .oa-hero {
+    padding: 75px 24px 65px;
+  }
+
+  .oa-hero h1 {
+    font-size: 35px;
+  }
+
+  .oa-hero-text {
+    font-size: 15px;
+  }
+
+  .oa-modules {
+    padding: 75px 24px;
+  }
+
+  .oa-section-heading {
+    margin-bottom: 40px;
+  }
+
+  .oa-section-heading h2 {
+    font-size: 31px;
+  }
+
+  .oa-module-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oa-module {
+    grid-template-columns: 48px 1fr;
+    gap: 13px;
+    padding: 24px 0;
+  }
+
+  .oa-number {
+    font-size: 35px;
+  }
+
+  .oa-practices {
+    padding: 75px 24px;
+  }
+
+  .oa-practice {
+    grid-template-columns: 75px 1fr;
+    gap: 12px;
+  }
+
+  .oa-meditations {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 60px;
+    padding-top: 45px;
+  }
+
+  .oa-meditations ol {
+    gap: 13px 15px;
+  }
+
+  .oa-meditations li {
+    font-size: 12px;
+  }
+
+  .oa-support {
+    padding: 75px 24px;
+  }
+
+  .oa-support-grid {
+    grid-template-columns: 1fr;
+    gap: 27px;
+  }
+
+  .oa-support-grid article {
+    padding-top: 20px;
+  }
+
+  .oa-prices {
+    padding: 75px 24px;
+  }
+
+  .oa-price-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .oa-price {
+    padding: 30px 20px;
+  }
+
+  .oa-admission {
+    padding: 75px 24px;
+  }
+
+  .oa-admission h2 {
+    font-size: 33px;
+  }
+
+  .oa-admission > p:not(.oa-eyebrow) {
+    font-size: 14px;
+  }
+
+  .oa-admission-button {
+    padding: 16px 18px;
+    gap: 12px;
+    font-size: 9px;
+  }
+
+}
+
