@@ -964,3 +964,22 @@ body {
 body:has(#escuela:target) .hero {
   display: none;
 }
+/* VISIBILIDAD DE LA PÁGINA ESCUELA */
+
+.escuela-intro {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.escuela-intro-inner {
+  display: grid !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.escuela-intro-content,
+.escuela-intro-image {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
