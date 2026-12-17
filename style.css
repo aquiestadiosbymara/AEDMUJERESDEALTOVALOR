@@ -1284,5 +1284,251 @@ body:has(#escuela:target) .hero {
     width: 32%;
     height: 160px;
   }
+  
+/* =========================================
+   AED · POR QUÉ NACE
+   CIELO DE DESTELLOS DORADOS
+========================================= */
+
+.escuela-origen {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 110px 7%;
+  background:
+    radial-gradient(
+      ellipse at 12% 20%,
+      rgba(232, 195, 200, .12),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 88% 78%,
+      rgba(243, 227, 181, .12),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #7A2E3A, #4A1A17);
+  color: #FFFDFB;
+}
+
+/* ÁREA DE ESTRELLAS */
+
+.origen-stars {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.origen-star {
+  position: absolute;
+  display: block;
+  color: #F3E3B5;
+  text-shadow:
+    0 0 7px rgba(243, 227, 181, .8),
+    0 0 18px rgba(243, 227, 181, .45);
+  animation: origen-destello 4s ease-in-out infinite;
+}
+
+/* Posiciones y tamaños diferentes */
+
+.star-01 { top: 8%; left: 8%; font-size: 25px; }
+.star-02 { top: 16%; left: 23%; font-size: 15px; animation-delay: 1s; }
+.star-03 { top: 28%; left: 5%; font-size: 19px; animation-delay: 2s; }
+.star-04 { top: 43%; left: 12%; font-size: 30px; animation-delay: .6s; }
+.star-05 { top: 66%; left: 5%; font-size: 17px; animation-delay: 1.8s; }
+.star-06 { top: 83%; left: 16%; font-size: 24px; animation-delay: .4s; }
+.star-07 { top: 92%; left: 43%; font-size: 15px; animation-delay: 2.2s; }
+.star-08 { top: 10%; right: 12%; font-size: 28px; animation-delay: 1.4s; }
+.star-09 { top: 20%; right: 5%; font-size: 17px; animation-delay: .8s; }
+.star-10 { top: 34%; right: 15%; font-size: 23px; animation-delay: 2.5s; }
+.star-11 { top: 49%; right: 5%; font-size: 18px; animation-delay: .3s; }
+.star-12 { top: 61%; right: 12%; font-size: 29px; animation-delay: 1.6s; }
+.star-13 { top: 78%; right: 5%; font-size: 17px; animation-delay: 2.1s; }
+.star-14 { top: 89%; right: 27%; font-size: 22px; animation-delay: .9s; }
+.star-15 { top: 4%; left: 48%; font-size: 13px; animation-delay: 1.7s; }
+.star-16 { top: 73%; left: 29%; font-size: 16px; animation-delay: .5s; }
+.star-17 { top: 36%; left: 31%; font-size: 13px; animation-delay: 2.3s; }
+.star-18 { top: 56%; right: 30%; font-size: 14px; animation-delay: 1.2s; }
+.star-19 { top: 95%; right: 46%; font-size: 16px; animation-delay: .7s; }
+.star-20 { top: 7%; right: 36%; font-size: 18px; animation-delay: 2.6s; }
+
+/* ANIMACIÓN DEL BRILLO */
+
+@keyframes origen-destello {
+  0%, 100% {
+    opacity: .35;
+    transform: scale(.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* TEXTO CENTRAL */
+
+.origen-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.origen-kicker {
+  margin-bottom: 32px;
+  color: #F3E3B5;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.origen-title {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #FFFDFB;
+  font-family: var(--sans);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.8px;
+}
+
+.origen-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 36px auto;
+  color: #F3E3B5;
+  font-size: 19px;
+}
+
+.origen-divider::before,
+.origen-divider::after {
+  content: "";
+  width: 65px;
+  height: 1px;
+  background: rgba(243, 227, 181, .65);
+}
+
+.origen-lead {
+  max-width: 700px;
+  margin: 0 auto 34px;
+  color: #F6E1E5;
+  font-family: var(--sans);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.origen-body {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.origen-body p {
+  color: #FFFDFB;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+.origen-body .origen-emphasis {
+  max-width: 680px;
+  margin: 8px auto;
+  color: #F3E3B5;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.origen-closing {
+  max-width: 760px;
+  margin: 48px auto 0;
+  padding-top: 30px;
+  border-top: 1px solid rgba(243, 227, 181, .4);
+}
+
+.origen-closing p {
+  color: #FFFDFB;
+  font-family: var(--sans);
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.origen-final-star {
+  display: block;
+  margin-top: 23px;
+  color: #F3E3B5;
+  font-size: 27px;
+  text-shadow: 0 0 15px rgba(243, 227, 181, .8);
+}
+
+/* MÓVIL */
+
+@media (max-width: 620px) {
+
+  .escuela-origen {
+    padding: 78px 25px;
+  }
+
+  .origen-kicker {
+    margin-bottom: 25px;
+  }
+
+  .origen-title {
+    font-size: 31px;
+  }
+
+  .origen-divider {
+    margin: 28px auto;
+  }
+
+  .origen-lead {
+    font-size: 17px;
+  }
+
+  .origen-body {
+    gap: 20px;
+  }
+
+  .origen-body p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .origen-body .origen-emphasis {
+    font-size: 18px;
+  }
+
+  .origen-closing p {
+    font-size: 18px;
+  }
+
+  .star-15,
+  .star-17,
+  .star-18,
+  .star-20 {
+    display: none;
+  }
+}
+
+/* RESPETAR LA PREFERENCIA DE MENOS ANIMACIÓN */
+
+@media (prefers-reduced-motion: reduce) {
+  .origen-star {
+    animation: none;
+    opacity: .75;
+  }
+}
+
 
 }
