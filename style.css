@@ -983,3 +983,306 @@ body:has(#escuela:target) .hero {
   visibility: visible !important;
   opacity: 1 !important;
 }
+
+/* =========================================
+   ESCUELA AED · ¿ES AED PARA TI?
+   COMPOSICIÓN EDITORIAL ASIMÉTRICA
+========================================= */
+
+.escuela-fit {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 105px 4%;
+  background: #F7F1EA;
+  color: #2B1D1B;
+}
+
+.escuela-fit-inner {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(210px, .85fr) minmax(420px, 1.45fr) minmax(210px, .85fr);
+  align-items: center;
+  column-gap: clamp(25px, 4vw, 70px);
+}
+
+/* TEXTO CENTRAL */
+
+.fit-copy {
+  max-width: 620px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  padding: 35px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.fit-kicker {
+  margin-bottom: 32px;
+  font-family: var(--sans);
+  color: var(--vino);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.fit-heading {
+  margin: 0 auto 38px;
+  color: var(--burdeos);
+  font-family: var(--sans);
+  font-size: clamp(30px, 2.8vw, 43px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.8px;
+}
+
+.fit-question {
+  margin: 0 0 15px;
+  color: var(--vino);
+  font-family: var(--sans);
+  font-size: clamp(23px, 2vw, 29px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.fit-intro {
+  margin-bottom: 22px;
+  color: var(--piedra);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.fit-points {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.fit-points p {
+  max-width: 500px;
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.75;
+}
+
+/* FOTOGRAFÍAS FLOTANTES */
+
+.fit-side {
+  position: relative;
+  width: 100%;
+  min-height: 680px;
+}
+
+.fit-photo {
+  position: absolute;
+  margin: 0;
+  isolation: isolate;
+}
+
+.fit-photo::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -20px;
+  border-radius: 50%;
+  filter: blur(28px);
+  opacity: .8;
+}
+
+.fit-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 14px 35px rgba(43, 29, 27, .10);
+}
+
+/* IZQUIERDA: BLANCO Y NEGRO */
+
+.fit-side-left .fit-photo img {
+  filter: grayscale(100%) contrast(1.04);
+}
+
+.fit-side-left .fit-photo::before {
+  background: radial-gradient(
+    ellipse,
+    rgba(232, 195, 200, .85),
+    rgba(246, 225, 229, .2) 65%,
+    transparent 80%
+  );
+}
+
+.fit-left-one {
+  top: 3%;
+  left: 3%;
+  width: 64%;
+  height: 245px;
+}
+
+.fit-left-two {
+  top: 34%;
+  right: 0;
+  width: 62%;
+  height: 220px;
+}
+
+.fit-left-three {
+  bottom: 1%;
+  left: 5%;
+  width: 57%;
+  height: 225px;
+}
+
+/* DERECHA: LUZ Y ESPERANZA */
+
+.fit-side-right .fit-photo::before {
+  background: radial-gradient(
+    ellipse,
+    rgba(243, 227, 181, .95),
+    rgba(246, 225, 229, .25) 65%,
+    transparent 80%
+  );
+}
+
+.fit-right-one {
+  top: 2%;
+  right: 2%;
+  width: 59%;
+  height: 220px;
+}
+
+.fit-right-two {
+  top: 34%;
+  left: 0;
+  width: 65%;
+  height: 245px;
+}
+
+.fit-right-three {
+  bottom: 1%;
+  right: 2%;
+  width: 57%;
+  height: 220px;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+
+  .escuela-fit-inner {
+    grid-template-columns: minmax(140px, .65fr) minmax(340px, 1.7fr) minmax(140px, .65fr);
+    column-gap: 22px;
+  }
+
+  .fit-side {
+    min-height: 590px;
+  }
+
+  .fit-heading {
+    font-size: 34px;
+  }
+
+  .fit-photo img {
+    box-shadow: 0 10px 24px rgba(43, 29, 27, .09);
+  }
+
+}
+
+/* MÓVIL Y PANTALLAS ESTRECHAS */
+
+@media (max-width: 780px) {
+
+  .escuela-fit {
+    padding: 75px 24px;
+  }
+
+  .escuela-fit-inner {
+    grid-template-columns: 1fr;
+    row-gap: 15px;
+  }
+
+  .fit-side {
+    width: 100%;
+    max-width: 500px;
+    min-height: 280px;
+    margin: 0 auto;
+  }
+
+  .fit-copy {
+    padding: 45px 4px;
+  }
+
+  .fit-heading {
+    font-size: clamp(29px, 7vw, 39px);
+    margin-bottom: 30px;
+  }
+
+  .fit-question {
+    font-size: 25px;
+  }
+
+  .fit-intro {
+    font-size: 15px;
+  }
+
+  .fit-points {
+    gap: 13px;
+  }
+
+  .fit-points p {
+    font-size: 14px;
+  }
+
+  .fit-left-one {
+    top: 0;
+    left: 4%;
+    width: 31%;
+    height: 170px;
+  }
+
+  .fit-left-two {
+    top: 22%;
+    right: 5%;
+    width: 32%;
+    height: 170px;
+  }
+
+  .fit-left-three {
+    bottom: 0;
+    left: 32%;
+    width: 32%;
+    height: 160px;
+  }
+
+  .fit-right-one {
+    top: 0;
+    right: 5%;
+    width: 32%;
+    height: 165px;
+  }
+
+  .fit-right-two {
+    top: 20%;
+    left: 4%;
+    width: 32%;
+    height: 175px;
+  }
+
+  .fit-right-three {
+    bottom: 0;
+    right: 29%;
+    width: 32%;
+    height: 160px;
+  }
+
+}
