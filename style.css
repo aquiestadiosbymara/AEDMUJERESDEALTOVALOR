@@ -1782,3 +1782,47 @@ body:has(#escuela:target) .hero {
 
 }
 
+/* BOTÓN QUIERO FORMAR PARTE */
+
+.transformacion-cta {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 42px auto 0;
+  padding: 18px 30px;
+  background: var(--burdeos);
+  border: 1px solid var(--burdeos);
+  color: var(--perla);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+
+.transformacion-cta span {
+  color: var(--mantequilla);
+  font-size: 19px;
+  transition: transform .3s ease;
+}
+
+.transformacion-cta:hover {
+  background: transparent;
+  color: var(--burdeos);
+}
+
+.transformacion-cta:hover span {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 620px) {
+  .transformacion-cta {
+    margin-top: 32px;
+    padding: 16px 22px;
+    font-size: 9px;
+  }
+}
+
