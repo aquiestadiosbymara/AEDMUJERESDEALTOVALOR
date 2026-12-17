@@ -502,7 +502,7 @@ body {
 .headline-highlight {
   display: block;
   font-family: var(--script);
-  color: #E8C3C8;
+  color: #CC8794;
   font-size: clamp(64px, 6.5vw, 88px);
   font-weight: 400;
   line-height: 1;
