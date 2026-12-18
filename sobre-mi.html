@@ -1,1 +1,979 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi historia y mi camino de transformación junto a Dios. Conoce el origen de AED Mujeres de Alto Valor.">
+
+  <title>Sobre mí | AED Mujeres de Alto Valor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --crema: #F7F1EA;
+      --nude: #EADBCD;
+      --mantequilla: #F3E3B5;
+      --burdeos: #4A1A17;
+      --vino: #7A2E3A;
+      --tinta: #2B1D1B;
+      --piedra: #6E5C57;
+      --blanco: #FFFDFB;
+      --rosa: #E8C3C8;
+      --rosa-luz: #F6E1E5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--crema);
+      color: var(--tinta);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 400;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* CABECERA */
+
+    .header {
+      min-height: 88px;
+      padding: 16px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      background: var(--blanco);
+      border-bottom: 1px solid rgba(74, 26, 23, .12);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .brand img {
+      width: 53px;
+      height: 53px;
+      object-fit: contain;
+    }
+
+    .brand span {
+      color: var(--burdeos);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      font-size: 13px;
+      color: var(--piedra);
+    }
+
+    .nav a {
+      transition: color .25s ease;
+    }
+
+    .nav a:hover,
+    .nav .active {
+      color: var(--burdeos);
+    }
+
+    /* PORTADA */
+
+    .hero {
+      padding: 105px 8% 95px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 40%, rgba(246,225,229,.8), transparent 55%),
+        var(--crema);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--vino);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 8vw, 94px);
+      line-height: .98;
+      font-weight: 500;
+      color: var(--burdeos);
+      margin: 25px auto;
+      max-width: 850px;
+    }
+
+    .hero h1 em {
+      color: var(--vino);
+      font-weight: 400;
+    }
+
+    .hero p {
+      max-width: 590px;
+      margin: 25px auto 0;
+      font-size: 16px;
+      line-height: 1.9;
+      color: var(--piedra);
+      font-weight: 300;
+    }
+
+    .hero-signature {
+      font-family: 'Pinyon Script', cursive;
+      font-size: 35px;
+      color: var(--vino);
+      margin-top: 30px;
+    }
+
+    .hero-line {
+      width: 55px;
+      height: 1px;
+      background: var(--vino);
+      margin: 38px auto 0;
+    }
+
+    /* INTRODUCCIÓN */
+
+    .intro {
+      padding: 85px 9%;
+      background: var(--blanco);
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-size: clamp(24px, 3.5vw, 36px);
+      font-weight: 500;
+      color: var(--burdeos);
+      max-width: 750px;
+      line-height: 1.35;
+      margin: 0 auto 23px;
+    }
+
+    .intro p {
+      max-width: 680px;
+      margin: auto;
+      color: var(--piedra);
+      font-size: 15px;
+      line-height: 1.9;
+      font-weight: 300;
+    }
+
+    /* LÍNEA DEL TIEMPO */
+
+    .timeline {
+      padding: 100px 8%;
+      position: relative;
+    }
+
+    .timeline-heading {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .timeline-heading h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 6vw, 65px);
+      font-weight: 500;
+      color: var(--burdeos);
+      margin: 15px 0;
+    }
+
+    .timeline-heading p {
+      color: var(--piedra);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .timeline-list {
+      max-width: 1120px;
+      margin: auto;
+      position: relative;
+    }
+
+    .timeline-list::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--vino),
+        var(--mantequilla),
+        var(--vino),
+        transparent
+      );
+      transform: translateX(-50%);
+    }
+
+    .moment {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 85px;
+      align-items: center;
+      position: relative;
+      margin-bottom: 110px;
+    }
+
+    .moment:last-child {
+      margin-bottom: 0;
+    }
+
+    .moment:nth-child(even) .moment-photos {
+      order: 2;
+    }
+
+    .moment:nth-child(even) .moment-copy {
+      order: 1;
+      text-align: right;
+    }
+
+    .moment::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--vino);
+      border: 5px solid var(--crema);
+      transform: translate(-50%, -50%);
+      z-index: 2;
+    }
+
+    .moment-copy {
+      padding: 15px 0;
+    }
+
+    .moment-date {
+      display: inline-block;
+      color: var(--vino);
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .moment-copy h3 {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--burdeos);
+      font-size: clamp(32px, 4vw, 47px);
+      line-height: 1.05;
+      font-weight: 500;
+      margin: 0 0 19px;
+    }
+
+    .moment-copy p {
+      color: var(--piedra);
+      font-size: 14px;
+      line-height: 1.95;
+      font-weight: 300;
+      margin: 0 0 13px;
+    }
+
+    .moment-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .photo {
+      height: 290px;
+      overflow: hidden;
+      background: var(--nude);
+      border-radius: 2px;
+      box-shadow: 0 15px 35px rgba(43,29,27,.09);
+    }
+
+    .photo.tall {
+      height: 355px;
+    }
+
+    .photo.offset {
+      margin-top: 55px;
+    }
+
+    .photo img {
+      transition: transform .6s ease;
+    }
+
+    .photo:hover img {
+      transform: scale(1.04);
+    }
+
+    .photo-caption {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      color: var(--piedra);
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+
+    /* VÍDEO */
+
+    .video-frame {
+      margin-top: 22px;
+      background: var(--burdeos);
+      padding: 10px;
+      box-shadow: 0 15px 35px rgba(43,29,27,.12);
+    }
+
+    .video-frame video {
+      display: block;
+      width: 100%;
+      max-height: 420px;
+      background: #1d1110;
+    }
+
+    /* SEPTIEMBRE: JESÚS */
+
+    .jesus-moment {
+      background: var(--rosa-luz);
+      padding-top: 85px;
+      padding-bottom: 85px;
+      padding-left: 8%;
+      padding-right: 8%;
+      margin-left: -8vw;
+      margin-right: -8vw;
+    }
+
+    .jesus-moment .moment {
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    /* PRESENTE */
+
+    .present {
+      background:
+        radial-gradient(ellipse at 50% 25%, rgba(243,227,181,.24), transparent 55%),
+        var(--burdeos);
+      color: var(--blanco);
+      padding: 110px 8%;
+      text-align: center;
+    }
+
+    .present .eyebrow {
+      color: var(--mantequilla);
+    }
+
+    .present h2 {
+      max-width: 850px;
+      margin: 22px auto;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 7vw, 78px);
+      line-height: 1;
+      font-weight: 500;
+      color: var(--blanco);
+    }
+
+    .present h2 em {
+      color: var(--mantequilla);
+      font-weight: 400;
+    }
+
+    .present-intro {
+      max-width: 680px;
+      margin: 0 auto 55px;
+      color: rgba(255,253,251,.83);
+      font-size: 15px;
+      line-height: 1.95;
+      font-weight: 300;
+    }
+
+    .present-photos {
+      max-width: 950px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 1fr;
+      gap: 17px;
+      align-items: center;
+    }
+
+    .present-photos .photo {
+      height: 340px;
+      box-shadow: 0 15px 35px rgba(0,0,0,.2);
+    }
+
+    .present-photos .photo:nth-child(2) {
+      height: 410px;
+    }
+
+    .present-photos .photo:nth-child(3) {
+      margin-top: 45px;
+    }
+
+    .present-signature {
+      font-family: 'Pinyon Script', cursive;
+      font-size: 43px;
+      color: var(--mantequilla);
+      margin-top: 55px;
+    }
+
+    /* CIERRE */
+
+    .closing {
+      padding: 105px 9%;
+      background: var(--crema);
+      text-align: center;
+    }
+
+    .closing h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 5vw, 58px);
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--burdeos);
+      max-width: 790px;
+      margin: 0 auto 25px;
+    }
+
+    .closing p {
+      color: var(--piedra);
+      font-size: 15px;
+      line-height: 1.9;
+      max-width: 650px;
+      margin: 0 auto 35px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 16px 32px;
+      background: var(--burdeos);
+      color: var(--blanco);
+      font-size: 11px;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+      transition: background .3s ease, transform .3s ease;
+    }
+
+    .cta:hover {
+      background: var(--vino);
+      transform: translateY(-3px);
+    }
+
+    /* PIE */
+
+    .footer {
+      padding: 35px 7%;
+      background: var(--blanco);
+      text-align: center;
+      border-top: 1px solid rgba(74,26,23,.12);
+    }
+
+    .footer p {
+      font-size: 11px;
+      color: var(--piedra);
+      letter-spacing: .5px;
+    }
+
+    .footer a {
+      color: var(--vino);
+    }
+
+    /* MÓVILES */
+
+    @media (max-width: 760px) {
+      .header {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px 19px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 75px 7%;
+      }
+
+      .intro {
+        padding: 65px 7%;
+      }
+
+      .timeline {
+        padding: 75px 7%;
+      }
+
+      .timeline-heading {
+        margin-bottom: 55px;
+      }
+
+      .timeline-list::before {
+        left: 7px;
+      }
+
+      .moment,
+      .moment:nth-child(even) {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        margin-bottom: 75px;
+        padding-left: 28px;
+      }
+
+      .moment::before {
+        left: 7px;
+        top: 15px;
+        transform: translate(-50%, 0);
+      }
+
+      .moment:nth-child(even) .moment-photos,
+      .moment:nth-child(even) .moment-copy {
+        order: initial;
+      }
+
+      .moment:nth-child(even) .moment-copy {
+        text-align: left;
+      }
+
+      .moment-copy {
+        padding: 0;
+      }
+
+      .moment-copy h3 {
+        font-size: 39px;
+      }
+
+      .photo {
+        height: 230px;
+      }
+
+      .photo.tall {
+        height: 285px;
+      }
+
+      .photo.offset {
+        margin-top: 30px;
+      }
+
+      .jesus-moment {
+        padding: 65px 7%;
+        margin-left: -7vw;
+        margin-right: -7vw;
+      }
+
+      .present {
+        padding: 80px 7%;
+      }
+
+      .present-photos {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .present-photos .photo,
+      .present-photos .photo:nth-child(2) {
+        height: 260px;
+      }
+
+      .present-photos .photo:nth-child(3) {
+        grid-column: 1 / -1;
+        width: 75%;
+        height: 300px;
+        margin: 5px auto 0;
+      }
+
+      .closing {
+        padding: 75px 7%;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .brand span {
+        font-size: 11px;
+      }
+
+      .moment-photos {
+        gap: 8px;
+      }
+
+      .photo {
+        height: 195px;
+      }
+
+      .photo.tall {
+        height: 240px;
+      }
+
+      .present-photos .photo,
+      .present-photos .photo:nth-child(2) {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- CABECERA -->
+  <header class="header">
+    <a class="brand" href="index.html">
+      <img src="ChatGPT%20Image%2028%20sept%202026,%2010_34_49.png" alt="Logo AED">
+      <span>Mujeres de Alto Valor</span>
+    </a>
+
+    <nav class="nav">
+      <a href="escuela.html">Escuela</a>
+      <a href="sobre-mi.html" class="active">Sobre mí</a>
+      <a href="oferta.html">Oferta</a>
+      <a href="index.html#preguntas">Preguntas frecuentes</a>
+    </nav>
+  </header>
+
+  <!-- PORTADA -->
+  <section class="hero">
+    <span class="eyebrow">Mi testimonio</span>
+    <h1>Mi historia,<br>un camino <em>hacia Él</em></h1>
+    <p>
+      No siempre viví desde la paz que hoy siento.
+      Este es el recorrido de cómo Dios fue guiando mis pasos,
+      transformando mi interior y mostrándome quién soy en Él.
+    </p>
+    <div class="hero-signature">Una historia de transformación</div>
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- INTRODUCCIÓN -->
+  <section class="intro">
+    <h2>Para comprender quién soy hoy, quiero enseñarte de dónde vengo.</h2>
+    <p>
+      Durante mucho tiempo busqué fuera el amor, la seguridad y la felicidad
+      que tanto necesitaba. Hubo etapas en las que no sabía cómo salir de
+      aquello que estaba viviendo. Pero, incluso cuando todavía no entendía
+      lo que estaba pasando, Dios ya estaba llamando a mi corazón.
+    </p>
+  </section>
+
+  <!-- LÍNEA DEL TIEMPO -->
+  <main class="timeline">
+
+    <div class="timeline-heading">
+      <span class="eyebrow">Mi recorrido</span>
+      <h2>Cada etapa tuvo un propósito</h2>
+      <p>Un camino de búsqueda, decisiones, transformación y fe.</p>
+    </div>
+
+    <div class="timeline-list">
+
+      <!-- MYKONOS -->
+      <section class="moment">
+        <div class="moment-photos">
+          <div>
+            <div class="photo tall">
+              <img src="mikonos.jpeg" alt="Mi viaje a Mykonos">
+            </div>
+            <div class="photo-caption">Mykonos</div>
+          </div>
+          <div>
+            <div class="photo offset">
+              <img src="playa.jpeg" alt="Un momento de mi viaje">
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-copy">
+          <span class="moment-date">El primer llamado</span>
+          <h3>Algo dentro de mí empezó a despertar</h3>
+          <p>
+            Llegó un momento en el que estaba agotada de vivir como vivía.
+            Necesitaba encontrar algo diferente, aunque todavía no sabía
+            exactamente qué era.
+          </p>
+          <p>
+            Durante un viaje a Mykonos empecé a sentir algo que no sabía
+            explicar. Hablé de Dios, empecé a hacerme preguntas y regresé
+            a casa con una inquietud que ya no podía ignorar.
+          </p>
+        </div>
+      </section>
+
+      <!-- SEPTIEMBRE A ENERO -->
+      <section class="moment">
+        <div class="moment-photos">
+          <div>
+            <div class="photo tall">
+              <img src="LLORAR.jpeg" alt="Un momento difícil de mi vida">
+            </div>
+          </div>
+          <div>
+            <div class="photo offset">
+              <img src="leer.jpeg" alt="Buscando respuestas junto al mar">
+            </div>
+            <div class="photo" style="height:190px; margin-top:12px;">
+              <img src="fiesta.jpeg" alt="Una etapa de mi vida">
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-copy">
+          <span class="moment-date">Septiembre · Enero</span>
+          <h3>Sentía el llamado, pero tenía miedo</h3>
+          <p>
+            Empecé a sentir que necesitaba acercarme a Dios, pero dar ese
+            paso también significaba enfrentarme a la posibilidad de dejar
+            atrás muchas cosas a las que estaba aferrada.
+          </p>
+          <p>
+            Durante meses viví una lucha interior. Quería cambiar, quería
+            conocer a Dios, pero todavía no sabía cómo soltar la vida
+            que conocía.
+          </p>
+          <p>
+            El 4 de noviembre salí a la playa con un libro. Quería empezar
+            a desarrollarme, quería encontrar respuestas. Pero todavía
+            tenía mucho miedo.
+          </p>
+        </div>
+      </section>
+
+      <!-- ENERO -->
+      <section class="moment">
+        <div class="moment-photos">
+          <div>
+            <div class="photo tall">
+              <img src="BIBLIA.jpeg" alt="La Biblia que recibí en Navidad">
+            </div>
+          </div>
+          <div>
+            <div class="photo offset">
+              <img src="cambiar.jpeg" alt="El comienzo de mi transformación">
+            </div>
+            <div class="photo" style="height:190px; margin-top:12px;">
+              <img src="trabajo.jpg" alt="Trabajando durante mi proceso de cambio">
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-copy">
+          <span class="moment-date">Enero · La decisión</span>
+          <h3>Decidí empezar a cambiar mi vida</h3>
+          <p>
+            Llegó un momento en el que sentí que ya no podía continuar
+            viviendo aquella lucha interior. Empecé a acercarme a la Biblia,
+            a levantarme temprano y a buscar respuestas.
+          </p>
+          <p>
+            También decidí invertir en mi desarrollo y comprometerme
+            de verdad con mi transformación. Empecé a enfrentarme a mis
+            heridas, a perdonar y a revisar muchas cosas que durante años
+            habían condicionado mi manera de vivir.
+          </p>
+          <p>
+            No fue un proceso sencillo. Muchas cosas cambiaron y tuve
+            que aprender a caminar de una manera diferente.
+          </p>
+        </div>
+      </section>
+
+      <!-- MARZO -->
+      <section class="moment">
+        <div class="moment-photos">
+          <div>
+            <div class="photo tall">
+              <img src="INICIO.jpeg" alt="Mis primeros pasos en redes">
+            </div>
+          </div>
+          <div>
+            <div class="photo offset">
+              <img src="MARZO.jpeg" alt="Una etapa de crecimiento">
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-copy">
+          <span class="moment-date">Marzo · Nuevos comienzos</span>
+          <h3>Empecé a construir algo nuevo</h3>
+          <p>
+            Comencé a abrirme camino en las redes sociales y a explorar
+            nuevas posibilidades. En aquel momento todavía tenía muchas
+            cosas que aprender y mis motivaciones no eran las mismas
+            que tengo hoy.
+          </p>
+          <p>
+            Dios siguió trabajando en mi interior. Poco a poco fui
+            comprendiendo que mi transformación no consistía solamente
+            en cambiar lo que hacía, sino también en descubrir desde
+            dónde estaba viviendo.
+          </p>
+        </div>
+      </section>
+
+      <!-- AGOSTO -->
+      <section class="moment">
+        <div class="moment-photos">
+          <div>
+            <div class="photo tall">
+              <img src="trabjomentoria.jpeg" alt="Trabajando y dando mentorías">
+            </div>
+          </div>
+          <div>
+            <div class="photo offset">
+              <img src="trabjomentoria.jpeg" alt="Una etapa de trabajo y mentorías">
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-copy">
+          <span class="moment-date">Agosto · Una gran renuncia</span>
+          <h3>Tuve que soltar una etapa de mi vida</h3>
+          <p>
+            Durante este camino hubo decisiones que nunca imaginé tener
+            que tomar. En agosto dejé mi trabajo y tuve que cerrar una
+            etapa que había formado parte de mi vida.
+          </p>
+          <p>
+            No estaba construyendo solamente un proyecto nuevo.
+            Estaba atravesando una transformación que me estaba llevando
+            a replantearme quién era, qué quería y para qué estaba aquí.
+          </p>
+
+          <div class="video-frame">
+            <video controls playsinline preload="metadata">
+              <source src="video.mov" type="video/quicktime">
+              Tu navegador no puede reproducir este vídeo.
+            </video>
+          </div>
+          <div class="photo-caption">Una parte de mi camino profesional</div>
+        </div>
+      </section>
+
+      <!-- SEPTIEMBRE: JESÚS -->
+      <section class="jesus-moment">
+        <section class="moment">
+          <div class="moment-photos">
+            <div>
+              <div class="photo tall">
+                <img src="amor.jpeg" alt="Una etapa de mi relación con Jesús">
+              </div>
+            </div>
+            <div>
+              <div class="photo offset">
+                <img src="Dios.jpeg" alt="Mi camino de fe">
+              </div>
+              <div class="photo" style="height:190px; margin-top:12px;">
+                <img src="Jesús.jpeg" alt="Jesús, el centro de mi transformación">
+              </div>
+            </div>
+          </div>
+
+          <div class="moment-copy">
+            <span class="moment-date">Septiembre · Un encuentro más profundo</span>
+            <h3>Descubrí que todavía me faltaba conocerle</h3>
+            <p>
+              Había empezado a conocer a Dios, pero llegó un momento
+              en el que tuve que preguntarme si realmente estaba
+              comprendiendo la profundidad de quién era Él.
+            </p>
+            <p>
+              Comprendí que necesitaba conocer a Jesús y construir
+              una relación con Él y con el Espíritu Santo.
+            </p>
+            <p>
+              Ahí comenzó una transformación todavía más profunda.
+              Empecé a comprender mi identidad como hija de Dios
+              y a vivir mi relación con Él de una manera diferente.
+            </p>
+          </div>
+        </section>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- DICIEMBRE: PRESENTE -->
+  <section class="present">
+    <span class="eyebrow">Diciembre · Mi presente</span>
+    <h2>Hoy sé quién soy <em>en Él</em></h2>
+
+    <p class="present-intro">
+      Hoy puedo mirar atrás y reconocer cuánto ha cambiado mi vida.
+      He encontrado una paz, un amor y una identidad que antes buscaba
+      fuera. No porque mi camino haya sido perfecto, sino porque Dios
+      ha transformado mi manera de verme, de vivir y de entender mi propósito.
+    </p>
+
+    <div class="present-photos">
+      <div class="photo">
+        <img src="AHORA.jpeg" alt="Mi vida hoy">
+      </div>
+      <div class="photo">
+        <img src="yo.jpeg" alt="Mi presente">
+      </div>
+      <div class="photo">
+        <img src="mentora.jpeg" alt="Mi camino como mentora">
+      </div>
+    </div>
+
+    <div class="present-signature">
+      Lo que Él ha construido en mí
+    </div>
+  </section>
+
+  <!-- NACIMIENTO DE AED -->
+  <section class="closing">
+    <span class="eyebrow">El nacimiento de AED</span>
+    <h2>Mi transformación no quería quedarse solamente en mi historia.</h2>
+    <p>
+      De todo este camino nació un deseo: poner al servicio de otras
+      mujeres aquello que Dios ha ido construyendo en mí. Acompañarlas
+      a descubrir su identidad desde Su amor y a construir una relación
+      con Él que transforme su manera de vivir.
+    </p>
+    <a class="cta" href="escuela.html">Descubre AED</a>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <p>AED MUJERES DE ALTO VALOR · Identidad · Fe · Propósito</p>
+    <p>
+      <a href="index.html">Inicio</a> ·
+      <a href="escuela.html">Escuela</a> ·
+      <a href="oferta.html">Oferta</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+
