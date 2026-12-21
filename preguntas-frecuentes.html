@@ -1,1 +1,1029 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resuelve tus dudas sobre AED Mujeres de Alto Valor, su acompañamiento, mentorías y proceso de transformación.">
+  <title>Preguntas frecuentes | AED Mujeres de Alto Valor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --crema: #F7F1EA;
+      --nude: #EADBCD;
+      --rosa: #E8C3C8;
+      --rosa-luz: #F6E1E5;
+      --burdeos: #4A1A17;
+      --vino: #7A2E3A;
+      --tinta: #2B1D1B;
+      --piedra: #6E5C57;
+      --blanco: #FFFDFB;
+      --mantequilla: #F3E3B5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--crema);
+      color: var(--tinta);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 400;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* CABECERA */
+
+    .site-header {
+      width: 100%;
+      padding: 17px 7%;
+      background: var(--blanco);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      position: relative;
+      z-index: 10;
+      border-bottom: 1px solid rgba(74, 26, 23, .10);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--burdeos);
+      font-size: 23px;
+      line-height: 1;
+      font-weight: 600;
+    }
+
+    .brand-name span {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 6px;
+      color: var(--piedra);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .main-nav a {
+      font-size: 12px;
+      letter-spacing: .5px;
+      color: var(--tinta);
+      transition: color .25s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      color: var(--vino);
+    }
+
+    /* PORTADA */
+
+    .faq-hero {
+      min-height: 440px;
+      padding: 95px 20px 85px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 45%, rgba(232,195,200,.55), transparent 55%),
+        var(--crema);
+    }
+
+    .hero-decoration {
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border: 1px solid rgba(122,46,58,.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-decoration.one {
+      top: -190px;
+      left: -100px;
+    }
+
+    .hero-decoration.two {
+      bottom: -220px;
+      right: -100px;
+      width: 410px;
+      height: 410px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--vino);
+      margin-bottom: 23px;
+      position: relative;
+    }
+
+    .faq-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 8vw, 91px);
+      line-height: .95;
+      font-weight: 500;
+      color: var(--burdeos);
+      max-width: 900px;
+      position: relative;
+    }
+
+    .faq-hero h1 em {
+      color: var(--vino);
+      font-weight: 400;
+    }
+
+    .hero-script {
+      font-family: 'Pinyon Script', cursive;
+      color: var(--vino);
+      font-size: 37px;
+      margin-top: 19px;
+      position: relative;
+    }
+
+    .hero-description {
+      max-width: 510px;
+      color: var(--piedra);
+      font-size: 14px;
+      line-height: 1.9;
+      margin-top: 22px;
+      position: relative;
+    }
+
+    .hero-star {
+      position: absolute;
+      color: #B18A50;
+      font-size: 20px;
+    }
+
+    .star-one {
+      top: 28%;
+      left: 18%;
+    }
+
+    .star-two {
+      bottom: 24%;
+      right: 17%;
+      font-size: 15px;
+    }
+
+    /* CONTENIDO */
+
+    .faq-content {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 25px 35px 110px;
+    }
+
+    .faq-intro {
+      text-align: center;
+      margin: 0 auto 65px;
+      max-width: 620px;
+    }
+
+    .faq-intro .small-label {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--vino);
+      font-size: 10px;
+      margin-bottom: 15px;
+    }
+
+    .faq-intro h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 500;
+      color: var(--burdeos);
+      margin-bottom: 13px;
+    }
+
+    .faq-intro p {
+      color: var(--piedra);
+      line-height: 1.9;
+      font-size: 14px;
+    }
+
+    /* CATEGORÍAS */
+
+    .faq-category {
+      margin-bottom: 65px;
+    }
+
+    .category-heading {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 23px;
+    }
+
+    .category-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 43px;
+      line-height: 1;
+      color: var(--vino);
+      font-weight: 500;
+    }
+
+    .category-heading h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      color: var(--burdeos);
+      font-weight: 600;
+    }
+
+    .category-heading p {
+      font-size: 11px;
+      color: var(--piedra);
+      letter-spacing: .5px;
+      margin-top: 3px;
+    }
+
+    .category-line {
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(to right, var(--nude), transparent);
+      margin-left: 8px;
+    }
+
+    /* PREGUNTAS DESPLEGABLES */
+
+    .faq-item {
+      background: rgba(255,253,251,.76);
+      border: 1px solid rgba(122,46,58,.13);
+      border-radius: 3px;
+      margin-bottom: 12px;
+      transition: border-color .3s ease, box-shadow .3s ease;
+    }
+
+    .faq-item:hover,
+    .faq-item.open {
+      border-color: rgba(122,46,58,.38);
+      box-shadow: 0 8px 25px rgba(74,26,23,.045);
+    }
+
+    .faq-question {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 23px 25px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--burdeos);
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.6;
+    }
+
+    .faq-question span:first-child {
+      max-width: 90%;
+    }
+
+    .faq-icon {
+      width: 27px;
+      height: 27px;
+      min-width: 27px;
+      border: 1px solid rgba(122,46,58,.35);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--vino);
+      font-size: 18px;
+      font-weight: 300;
+      transition: transform .3s ease, background .3s ease, color .3s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--vino);
+      color: var(--blanco);
+    }
+
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows .4s ease;
+    }
+
+    .faq-item.open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer p,
+    .faq-answer ul {
+      padding: 0 25px 23px;
+      color: var(--piedra);
+      font-size: 13px;
+      line-height: 1.95;
+    }
+
+    .faq-answer p + p {
+      padding-top: 0;
+    }
+
+    .faq-answer ul {
+      padding-left: 45px;
+    }
+
+    .faq-answer li {
+      margin-bottom: 7px;
+    }
+
+    .faq-answer strong {
+      color: var(--burdeos);
+      font-weight: 600;
+    }
+
+    /* CIERRE */
+
+    .faq-closing {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(232,195,200,.22), transparent 65%),
+        var(--burdeos);
+      padding: 75px 25px 80px;
+      text-align: center;
+      color: var(--blanco);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .closing-star {
+      color: var(--mantequilla);
+      font-size: 19px;
+      margin-bottom: 18px;
+    }
+
+    .faq-closing h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(37px, 5vw, 55px);
+      line-height: 1.05;
+      font-weight: 500;
+      margin-bottom: 17px;
+    }
+
+    .faq-closing p {
+      max-width: 500px;
+      margin: 0 auto 29px;
+      font-size: 13px;
+      line-height: 1.9;
+      color: rgba(255,253,251,.8);
+    }
+
+    .closing-button {
+      display: inline-block;
+      padding: 15px 29px;
+      background: var(--mantequilla);
+      color: var(--burdeos);
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      transition: transform .25s ease, background .25s ease;
+    }
+
+    .closing-button:hover {
+      transform: translateY(-3px);
+      background: var(--blanco);
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+      background: var(--blanco);
+      text-align: center;
+      padding: 35px 20px 25px;
+      border-top: 1px solid rgba(74,26,23,.10);
+    }
+
+    .footer-brand {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--burdeos);
+      font-size: 24px;
+      margin-bottom: 17px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .footer-links a {
+      font-size: 11px;
+      color: var(--piedra);
+      transition: color .2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--vino);
+    }
+
+    .footer-copy {
+      color: #9A8983;
+      font-size: 10px;
+      letter-spacing: .5px;
+    }
+
+    /* MÓVIL */
+
+    @media (max-width: 760px) {
+      .site-header {
+        padding: 14px 5%;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      .brand-name {
+        font-size: 21px;
+      }
+
+      .main-nav {
+        justify-content: center;
+        gap: 15px 20px;
+      }
+
+      .main-nav a {
+        font-size: 11px;
+      }
+
+      .faq-hero {
+        min-height: 390px;
+        padding: 75px 22px;
+      }
+
+      .hero-description {
+        font-size: 13px;
+      }
+
+      .hero-star {
+        opacity: .5;
+      }
+
+      .faq-content {
+        padding: 15px 19px 75px;
+      }
+
+      .faq-intro {
+        margin-bottom: 48px;
+      }
+
+      .faq-category {
+        margin-bottom: 48px;
+      }
+
+      .category-heading {
+        gap: 12px;
+      }
+
+      .category-number {
+        font-size: 36px;
+      }
+
+      .category-heading h3 {
+        font-size: 24px;
+      }
+
+      .category-heading p {
+        font-size: 10px;
+      }
+
+      .faq-question {
+        padding: 19px 16px;
+        font-size: 13px;
+        gap: 12px;
+      }
+
+      .faq-answer p,
+      .faq-answer ul {
+        padding-left: 17px;
+        padding-right: 17px;
+        font-size: 12px;
+      }
+
+      .faq-answer ul {
+        padding-left: 35px;
+      }
+
+      .faq-closing {
+        padding: 65px 23px;
+      }
+
+      .footer-links {
+        gap: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="ChatGPT%20Image%2028%20sept%202026,%2010_34_49.png" alt="AED">
+      <div class="brand-name">
+        Mujeres de Alto Valor
+        <span>Identidad · Fe · Propósito</span>
+      </div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="escuela.html">Escuela</a>
+      <a href="sobre-mi.html">Sobre mí</a>
+      <a href="oferta.html">Oferta</a>
+      <a href="preguntas-frecuentes.html" class="active">Preguntas frecuentes</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="faq-hero">
+      <div class="hero-decoration one"></div>
+      <div class="hero-decoration two"></div>
+      <span class="hero-star star-one">✧</span>
+      <span class="hero-star star-two">✦</span>
+
+      <p class="eyebrow">AED · Mujeres de Alto Valor</p>
+
+      <h1>Todo lo que necesitas <em>saber</em></h1>
+
+      <p class="hero-script">Antes de comenzar tu camino</p>
+
+      <p class="hero-description">
+        Puede que tengas preguntas, dudas o simplemente quieras conocer
+        mejor lo que encontrarás dentro de AED. Aquí quiero responderte
+        con claridad y desde el corazón.
+      </p>
+    </section>
+
+    <section class="faq-content">
+
+      <div class="faq-intro">
+        <p class="small-label">Un espacio para ti</p>
+        <h2>Resolvamos tus dudas</h2>
+        <p>
+          Cada proceso comienza de una manera diferente.
+          Lee con calma, encuentra las respuestas que necesitas
+          y recuerda que no tienes que tenerlo todo resuelto
+          para dar el primer paso.
+        </p>
+      </div>
+
+      <!-- CATEGORÍA 1 -->
+
+      <section class="faq-category">
+        <div class="category-heading">
+          <span class="category-number">01</span>
+          <div>
+            <h3>Antes de comenzar</h3>
+            <p>Lo que quizá te estás preguntando</p>
+          </div>
+          <div class="category-line"></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Y si siento que AED es para mí, pero todavía tengo miedo de dar el paso?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Es completamente normal sentir miedo cuando estás a punto de hacer algo diferente a lo que llevas acostumbrada tanto tiempo. A veces, cuando sabemos que necesitamos un cambio, nuestra mente intenta llevarnos de vuelta a lo conocido, incluso cuando lo conocido ya no nos hace bien.
+              </p>
+              <p>
+                Pero quiero que te hagas una pregunta: ¿y si dentro de unos meses sigues exactamente en el mismo lugar por no haberte atrevido a dar ese paso?
+              </p>
+              <p>
+                El miedo puede parecer enorme cuando lo miramos desde fuera, pero muchas veces empieza a hacerse pequeño cuando decidimos avanzar. No necesitas tenerlo todo claro ni sentirte preparada al cien por cien. Solo necesitas estar dispuesta a comenzar.
+              </p>
+              <p>
+                Quizá esta decisión sea el principio de una etapa completamente diferente en tu vida y de una relación con Dios que todavía no has descubierto.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Necesito tener conocimientos sobre Dios o haber tenido una relación con Él para formar parte de AED?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                No. No necesitas saberlo todo sobre Dios, tener una fe perfecta ni haber construido previamente una relación con Él.
+              </p>
+              <p>
+                Precisamente, uno de los pilares fundamentales de AED es ayudarte a conocerlo de verdad, acercarte a Él y descubrir tu identidad como hija de Dios.
+              </p>
+              <p>
+                No tienes que llegar con todas las respuestas. Puedes llegar con dudas, preguntas e incluso sin saber muy bien por dónde empezar. Durante el proceso iremos trabajando tu mentalidad, tus creencias y tu identidad desde una perspectiva diferente.
+              </p>
+              <p>
+                AED no está pensado para mujeres que ya lo tienen todo resuelto, sino para mujeres que están dispuestas a abrirse a un proceso de transformación y a construir una relación más profunda con Dios.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿AED es para mí si ahora mismo me siento perdida, vacía o desconectada de quién soy?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Sí, AED está dirigido a mujeres que sienten que necesitan un cambio, que quieren dejar de vivir desconectadas de sí mismas y que desean descubrir quiénes son más allá de lo que han vivido, de sus circunstancias o de las creencias que han construido sobre ellas mismas.
+              </p>
+              <p>
+                A través de la fe, el trabajo personal y las herramientas que encontrarás en la escuela, podrás comenzar a construir una identidad más sólida y aprender a vivir desde ella.
+              </p>
+              <p>
+                Mi intención es acompañarte para que descubras que tienes un lugar, que tu vida tiene propósito y que no necesitas buscar constantemente fuera aquello que puedes empezar a construir desde dentro y desde tu relación con Dios.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORÍA 2 -->
+
+      <section class="faq-category">
+        <div class="category-heading">
+          <span class="category-number">02</span>
+          <div>
+            <h3>El acompañamiento</h3>
+            <p>Todo lo que encontrarás dentro de AED</p>
+          </div>
+          <div class="category-line"></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Qué incluye exactamente mi acompañamiento dentro de AED?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Tu acceso a AED incluye un acompañamiento completo que combina formación, prácticas personales y acompañamiento directo.
+              </p>
+              <p><strong>Dentro de la plataforma privada de Notion encontrarás:</strong></p>
+              <ul>
+                <li><strong>7 módulos:</strong> con diferentes clases, ejercicios, retos y recursos para trabajar tu identidad, mentalidad y crecimiento personal.</li>
+                <li><strong>Sección de prácticas:</strong> ejercicios y herramientas generales a los que podrás volver durante todo tu proceso.</li>
+                <li><strong>10 meditaciones guiadas:</strong> creadas a partir de canalizaciones que recibo a través de mi don espiritual y que convierto en meditaciones para acompañarte durante todo tu proceso.</li>
+                <li><strong>Sección de maestros:</strong> mensajes canalizados que vienen de parte de los guías espirituales, con enseñanzas y mensajes sobre la fe, la gratitud, la autoestima y otros aspectos de tu proceso de transformación.</li>
+              </ul>
+              <p><strong>Además, tendrás:</strong></p>
+              <ul>
+                <li><strong>Comunidad privada de WhatsApp:</strong> un espacio para compartir tus avances, reflexiones, dudas y experiencias con tus compañeras.</li>
+                <li><strong>Mentoría grupal todos los sábados:</strong> encuentros en directo por Zoom para trabajar diferentes temas, resolver dudas y profundizar en el proceso.</li>
+                <li><strong>Una sesión individual al mes:</strong> una videollamada de una hora conmigo para revisar tu evolución y valorar qué necesitas trabajar de manera más personalizada.</li>
+              </ul>
+              <p>
+                Y, por supuesto, durante el acompañamiento también podrás recibir recursos y materiales adicionales que comparta contigo cuando considere que pueden ayudarte.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Cómo funcionan las mentorías grupales de los sábados y qué ocurre si no puedo asistir?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Todos los sábados tendremos una mentoría grupal en directo a través de Zoom. El enlace de acceso se compartirá en el grupo privado de WhatsApp.
+              </p>
+              <p>
+                En estos encuentros trabajaremos diferentes temas relacionados con la identidad, la fe, la mentalidad y el contenido de AED. También tendremos espacio para resolver dudas, compartir experiencias y profundizar en aquello que necesitemos trabajar como comunidad.
+              </p>
+              <p>
+                La duración podrá variar según el tema y las necesidades del encuentro, porque quiero que podamos desarrollar cada sesión sin tener que cortar una conversación importante por cumplir un horario rígido.
+              </p>
+              <p>
+                ¿No puedes asistir un sábado? No pasa nada. Las sesiones se grabarán y se subirán a Notion para que puedas verlas posteriormente.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Para qué sirve la sesión individual mensual y qué diferencia hay respecto a las mentorías grupales?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                La sesión individual es un espacio privado entre tú y yo para revisar cómo está siendo tu proceso y valorar qué necesitas en ese momento.
+              </p>
+              <p>
+                No quiero que avances por la escuela sin saber si realmente estás aplicando lo aprendido o si hay algo que necesitas trabajar con más profundidad.
+              </p>
+              <p>
+                Durante esta videollamada de una hora podremos revisar tu evolución, hablar de las dificultades que estés encontrando y valorar si necesitas algún ejercicio, recurso o material adicional adaptado a tu situación.
+              </p>
+              <p>
+                También será un espacio para hablar de cuestiones más personales que quizá no quieras compartir delante del grupo.
+              </p>
+              <p>
+                La mentoría grupal nos permite aprender y crecer juntas; la sesión individual me permite prestarte atención de una manera más cercana y específica.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORÍA 3 -->
+
+      <section class="faq-category">
+        <div class="category-heading">
+          <span class="category-number">03</span>
+          <div>
+            <h3>Duración, pagos y acceso</h3>
+            <p>La parte práctica de tu decisión</p>
+          </div>
+          <div class="category-line"></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Qué diferencia hay entre los planes de tres meses, seis meses y un año?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Los tres planes incluyen exactamente el mismo acompañamiento y todos los recursos de AED. La diferencia está en la duración del acceso, la inversión y el compromiso que decides adquirir contigo misma.
+              </p>
+              <ul>
+                <li><strong>3 meses:</strong> 580 €.</li>
+                <li><strong>6 meses:</strong> 741 €.</li>
+                <li><strong>1 año:</strong> 1.400 €.</li>
+              </ul>
+              <p>
+                El periodo mínimo de acompañamiento es de tres meses porque quiero que tengas un tiempo real para conocer las herramientas, ponerlas en práctica y trabajar en tu transformación.
+              </p>
+              <p>
+                Los planes de seis meses y un año están pensados para las mujeres que desean mantener el acompañamiento durante más tiempo y profundizar en su proceso.
+              </p>
+              <p>
+                No hay un plan que garantice mejores resultados que otro: el cambio también dependerá de tu implicación, tu constancia y lo que hagas con todo lo que recibas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Puedo pagar a plazos o ampliar mi acompañamiento cuando termine mi plan?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Actualmente, el pago se realiza en un único importe, no ofrecemos pagos fraccionados.
+              </p>
+              <p>
+                Sin embargo, sí puedes ampliar tu acompañamiento cuando termine el periodo que hayas contratado.
+              </p>
+              <p>
+                Por ejemplo, si comienzas con el plan de tres meses, al acercarse la fecha de finalización me pondré en contacto contigo para revisar cómo ha ido tu proceso y conocer si deseas continuar.
+              </p>
+              <p>
+                Si decides renovar, podrás elegir el periodo que quieras contratar y te facilitaré el nuevo enlace de pago.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Qué ocurre cuando termina mi periodo de acompañamiento? ¿Pierdo el acceso a AED?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Cuando finaliza el periodo que has contratado, tu acceso a la plataforma privada de Notion y a la comunidad de WhatsApp termina, salvo que decidas renovar tu acompañamiento.
+              </p>
+              <p>
+                Antes de que llegue ese momento, me pondré en contacto contigo para revisar cómo estás, conocer tu evolución y hablar sobre la posibilidad de continuar.
+              </p>
+              <p>
+                Si decides renovar, podrás seguir formando parte de AED durante el nuevo periodo contratado.
+              </p>
+              <p>
+                Si decides no hacerlo, conservarás los materiales que hayas descargado durante tu estancia en la escuela, pero dejarás de tener acceso a la plataforma y a la comunidad privada.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORÍA 4 -->
+
+      <section class="faq-category">
+        <div class="category-heading">
+          <span class="category-number">04</span>
+          <div>
+            <h3>Confianza y valoración</h3>
+            <p>Con claridad y honestidad</p>
+          </div>
+          <div class="category-line"></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Para qué sirve la llamada de valoración y qué vamos a hablar durante ella?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                La llamada de valoración es un encuentro individual para conocerte, escuchar tu situación actual y descubrir si AED es realmente el acompañamiento adecuado para ti.
+              </p>
+              <p>
+                AED no está pensado para cualquier persona. Está dirigido a mujeres que desean trabajar en sí mismas, que están dispuestas a implicarse en su proceso y que buscan construir una vida más alineada con su identidad, su fe y su propósito.
+              </p>
+              <p>
+                Durante la llamada hablaremos de dónde te encuentras actualmente, qué estás viviendo, qué te gustaría transformar y qué esperas encontrar en AED.
+              </p>
+              <p>
+                También podrás preguntarme todo lo que necesites sobre la escuela y el acompañamiento.
+              </p>
+              <p>
+                Mi intención no es que entre todo el mundo, sino que cada mujer que forme parte de AED pueda encontrar un espacio en el que se sienta acompañada y donde realmente podamos trabajar juntas.
+              </p>
+              <p>
+                Si considero que AED puede ayudarte, te explicaré cómo dar el siguiente paso. Y si veo que no es el acompañamiento adecuado para tu situación, también te lo diré con total honestidad.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿AED sustituye a la terapia psicológica o a un tratamiento médico?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                No. AED es un espacio de crecimiento personal y acompañamiento espiritual. No es un servicio sanitario ni psicológico, y no sustituye la atención de profesionales de la salud mental ni ningún tratamiento médico.
+              </p>
+              <p>
+                Mi labor como mentora es compartir contigo mi experiencia, mi fe, las herramientas que me han ayudado y los recursos de desarrollo personal que trabajamos dentro de la escuela.
+              </p>
+              <p>
+                La relación con Dios puede ser una parte muy importante de tu vida y de tu proceso personal, pero eso no significa que debas abandonar una terapia, un tratamiento o la atención profesional que puedas necesitar.
+              </p>
+              <p>
+                Si estás atravesando una situación de salud mental, te animo a buscar o mantener el acompañamiento de un profesional cualificado. AED puede formar parte de tu crecimiento espiritual y personal, pero no pretende sustituir esa atención.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>¿Qué ocurre si empiezo el proceso y me cuesta mantener la constancia o aplicar lo aprendido?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>
+                Es posible que durante el proceso encuentres días en los que tengas más motivación y otros en los que te cueste avanzar. Eso forma parte de cualquier proceso de crecimiento.
+              </p>
+              <p>
+                No necesitas hacerlo todo perfectamente, pero sí necesitas estar dispuesta a implicarte.
+              </p>
+              <p>
+                Dentro de AED encontrarás clases, ejercicios, prácticas, mentorías y acompañamiento. Yo puedo compartir contigo mis conocimientos y ofrecerte herramientas para ayudarte a avanzar, pero no puedo tomar las decisiones por ti ni aplicar esas herramientas en tu lugar.
+              </p>
+              <p>
+                Tu transformación requiere tu participación, tus decisiones y tu compromiso contigo misma.
+              </p>
+              <p>
+                No se trata de ser perfecta ni de no fallar nunca. Se trata de aprender a levantarte, volver a comprometerte contigo y seguir avanzando incluso cuando el camino no sea tan sencillo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <section class="faq-closing">
+      <div class="closing-star">✧</div>
+      <h2>Quizá este sea<br>tu momento de comenzar.</h2>
+      <p>
+        Si después de resolver tus dudas sientes que AED puede ser el lugar
+        donde quieres comenzar esta nueva etapa, estaré encantada de conocerte.
+      </p>
+      <a class="closing-button" href="oferta.html">
+        Descubre AED
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">AED · Mujeres de Alto Valor</div>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="escuela.html">Escuela</a>
+      <a href="sobre-mi.html">Sobre mí</a>
+      <a href="oferta.html">Oferta</a>
+    </div>
+    <p class="footer-copy">Identidad · Fe · Propósito</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach((button) => {
+      button.addEventListener('click', () => {
+        const item = button.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        item.classList.toggle('open', !isOpen);
+        button.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
+  </script>
+
+</body>
+</html>
+
