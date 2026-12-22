@@ -2397,4 +2397,14 @@ body:has(#escuela:target) .hero {
   }
 
 }
+/* Ajuste de posición de la portada AED */
+.hero-copy {
+  justify-content: flex-start;
+  padding-top: clamp(35px, 4vw, 65px);
+}
 
+.hero-bottom {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
