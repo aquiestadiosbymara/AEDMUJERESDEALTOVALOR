@@ -2408,3 +2408,6 @@ body:has(#escuela:target) .hero {
   align-items: flex-start;
   gap: 12px;
 }
+.decorative-script {
+  bottom: 12px;
+}
