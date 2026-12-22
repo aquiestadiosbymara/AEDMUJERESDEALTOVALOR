@@ -1,1 +1,530 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Condiciones del Servicio | AED Mujeres de Alto Valor</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .conditions-page {
+      background: #F7F1EA;
+      min-height: 100vh;
+      padding: 85px 22px 100px;
+      color: #2B1D1B;
+    }
+
+    .conditions-container {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .conditions-eyebrow {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #7A2E3A;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .conditions-page h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 7vw, 65px);
+      font-weight: 500;
+      text-align: center;
+      color: #4A1A17;
+      margin: 0 0 15px;
+    }
+
+    .conditions-date {
+      font-family: 'Outfit', sans-serif;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: #6E5C57;
+      margin-bottom: 65px;
+    }
+
+    .conditions-intro {
+      border-top: 1px solid #D9C6B9;
+      border-bottom: 1px solid #D9C6B9;
+      padding: 28px 0;
+      margin-bottom: 45px;
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px;
+      line-height: 1.6;
+      color: #4A1A17;
+    }
+
+    .conditions-section {
+      margin-bottom: 35px;
+    }
+
+    .conditions-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 27px;
+      font-weight: 600;
+      color: #4A1A17;
+      margin: 0 0 13px;
+    }
+
+    .conditions-section h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #7A2E3A;
+      margin: 23px 0 10px;
+    }
+
+    .conditions-section p,
+    .conditions-section li {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: #514440;
+    }
+
+    .conditions-section p {
+      margin: 0 0 14px;
+    }
+
+    .conditions-section ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+
+    .conditions-section li {
+      padding-left: 5px;
+      margin-bottom: 7px;
+    }
+
+    .conditions-section strong {
+      color: #4A1A17;
+      font-weight: 600;
+    }
+
+    .conditions-email {
+      display: inline-block;
+      color: #7A2E3A;
+      text-decoration: none;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+
+    .conditions-email:hover {
+      text-decoration: underline;
+    }
+
+    .conditions-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 25px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      color: #514440;
+    }
+
+    .conditions-table th,
+    .conditions-table td {
+      padding: 14px 12px;
+      border-bottom: 1px solid #D9C6B9;
+      text-align: left;
+    }
+
+    .conditions-table th {
+      color: #4A1A17;
+      font-weight: 600;
+    }
+
+    .conditions-table td:last-child,
+    .conditions-table th:last-child {
+      text-align: right;
+    }
+
+    .conditions-closing {
+      border-top: 1px solid #D9C6B9;
+      margin-top: 55px;
+      padding-top: 30px;
+      text-align: center;
+    }
+
+    .conditions-closing p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      color: #4A1A17;
+      margin-bottom: 25px;
+    }
+
+    .conditions-home {
+      display: inline-block;
+      padding: 13px 27px;
+      background: #4A1A17;
+      color: #FFFDFB;
+      text-decoration: none;
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: background .3s ease;
+    }
+
+    .conditions-home:hover {
+      background: #7A2E3A;
+    }
+
+    @media (max-width: 600px) {
+      .conditions-page {
+        padding: 60px 20px 75px;
+      }
+
+      .conditions-date {
+        margin-bottom: 45px;
+      }
+
+      .conditions-section h2 {
+        font-size: 25px;
+      }
+
+      .conditions-section p,
+      .conditions-section li {
+        font-size: 13.5px;
+      }
+
+      .conditions-table {
+        font-size: 13px;
+      }
+
+      .conditions-table th,
+      .conditions-table td {
+        padding: 12px 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="conditions-page">
+    <div class="conditions-container">
+
+      <div class="conditions-eyebrow">AED · Mujeres de Alto Valor</div>
+
+      <h1>Condiciones del Servicio</h1>
+
+      <div class="conditions-date">
+        Última actualización: diciembre de 2026
+      </div>
+
+      <div class="conditions-intro">
+        Estas condiciones regulan la contratación y participación en
+        AED Mujeres de Alto Valor, una experiencia de formación,
+        acompañamiento y desarrollo personal y espiritual.
+      </div>
+
+      <section class="conditions-section">
+        <h2>1. Identificación</h2>
+
+        <p>Las presentes Condiciones del Servicio regulan el acceso, la contratación y la utilización de los servicios ofrecidos a través de AED Mujeres de Alto Valor.</p>
+
+        <p>La titular y prestadora de los servicios es <strong>Mara Triguero</strong>, persona física, con domicilio en Calle Naufragio 33 y correo electrónico de contacto <a class="conditions-email" href="mailto:aquiestadiosbymara@hotmail.com">aquiestadiosbymara@hotmail.com</a>.</p>
+
+        <p>En adelante, la actividad y la escuela podrán denominarse AED Mujeres de Alto Valor o AED.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>2. Aceptación de las condiciones</h2>
+
+        <p>La contratación de cualquiera de los planes de AED implica la lectura y aceptación de las presentes Condiciones del Servicio.</p>
+
+        <p>La persona interesada declara tener capacidad legal suficiente para contratar los servicios y se compromete a proporcionar información veraz cuando sea necesaria para gestionar la contratación.</p>
+
+        <p>Antes de formalizar la contratación, estas condiciones estarán disponibles para su consulta.</p>
+
+        <p>La participación en AED requiere una decisión voluntaria y un compromiso personal con el proceso de formación y acompañamiento.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>3. Servicio ofrecido</h2>
+
+        <p>AED Mujeres de Alto Valor es una experiencia de formación, acompañamiento y desarrollo personal y espiritual centrada en Dios, la identidad, la transformación interior, la fe y el propósito.</p>
+
+        <p>La experiencia se ofrece mediante tres modalidades de duración:</p>
+
+        <table class="conditions-table">
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Inversión</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>3 meses</td>
+              <td>580 €</td>
+            </tr>
+            <tr>
+              <td>6 meses</td>
+              <td>741 €</td>
+            </tr>
+            <tr>
+              <td>12 meses</td>
+              <td>1.400 €</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>Los tres planes incluyen el mismo contenido y estructura de acompañamiento. La diferencia entre ellos es el periodo de acceso contratado.</p>
+
+        <h3>Formación y contenidos</h3>
+
+        <p>El programa incluye siete módulos formativos creados por Mara Triguero, con clases grabadas, enseñanzas, ejercicios, propuestas y recursos para acompañar el proceso de cada alumna.</p>
+
+        <p>Además, la experiencia incluye:</p>
+
+        <ul>
+          <li>Una sección práctica con ejercicios, retos, actividades y recursos para aplicar lo aprendido.</li>
+          <li>Diez meditaciones guiadas creadas a partir de la canalización, mi don espiritual.</li>
+          <li>Una sección de maestros con mensajes canalizados que vienen de parte de los guías espirituales.</li>
+          <li>Materiales de apoyo, documentos, recursos y contenidos descargables creados por Mara Triguero para acompañar el proceso de transformación de las alumnas.</li>
+        </ul>
+
+        <h3>Acompañamiento y comunidad</h3>
+
+        <ul>
+          <li>Mentorías grupales en directo todos los sábados.</li>
+          <li>Una sesión individual de una hora al mes.</li>
+          <li>Acceso a una comunidad privada de WhatsApp.</li>
+          <li>Acceso a una plataforma privada de Notion donde se organiza el contenido y los recursos de AED.</li>
+        </ul>
+
+        <p>Las características concretas de los contenidos y servicios serán las comunicadas en la página de contratación y en los materiales informativos correspondientes en el momento de la contratación.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>4. Acceso a los contenidos y servicios</h2>
+
+        <p>El acceso a los contenidos, la plataforma privada y la comunidad se facilitará después de la confirmación del pago y de acuerdo con el procedimiento indicado por AED.</p>
+
+        <p>El acceso a Notion y a la comunidad privada de WhatsApp estará disponible durante el periodo contratado, salvo que se acuerde una renovación o continuidad del servicio.</p>
+
+        <p>Los materiales que se hayan descargado legítimamente durante el periodo de acceso podrán conservarse para uso personal una vez finalizado el acompañamiento, sin que ello implique autorización para distribuirlos, reproducirlos públicamente, venderlos o compartirlos con terceras personas.</p>
+
+        <p>Los contenidos, materiales y accesos son personales e intransferibles.</p>
+
+        <p>La titular podrá adoptar medidas razonables para proteger los contenidos frente a accesos no autorizados.</p>
+
+        <p>El acceso a determinados servicios podrá depender del correcto funcionamiento de plataformas externas utilizadas para prestar el servicio.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>5. Mentorías y acompañamiento individual</h2>
+
+        <h3>Mentorías grupales de los sábados</h3>
+
+        <p>Las mentorías grupales se realizarán los sábados mediante la plataforma de videollamadas comunicada por AED.</p>
+
+        <p>El enlace de acceso se facilitará a través de la comunidad privada de WhatsApp. La duración podrá variar según el contenido y las necesidades de cada sesión.</p>
+
+        <p>Cuando una alumna no pueda asistir, las sesiones podrán quedar grabadas y disponibles posteriormente en la plataforma privada de Notion, siempre que las circunstancias técnicas y organizativas lo permitan.</p>
+
+        <h3>Sesión individual mensual</h3>
+
+        <p>Cada alumna dispondrá de una sesión individual de una hora al mes durante su periodo de acompañamiento.</p>
+
+        <p>Esta sesión estará destinada a revisar su evolución, abordar cuestiones personales relacionadas con su proceso y ofrecer orientación, ejercicios o recursos adaptados a sus necesidades.</p>
+
+        <p>La fecha y el horario se acordarán previamente entre la alumna y AED, de acuerdo con la disponibilidad existente.</p>
+
+        <p>Las sesiones individuales y grupales forman parte del acompañamiento contratado y no constituyen servicios médicos, psicológicos ni terapéuticos.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>6. Comunidad privada</h2>
+
+        <p>El acceso a la comunidad privada de WhatsApp está destinado exclusivamente a las alumnas que tengan derecho a dicho acceso por haber contratado AED.</p>
+
+        <p>La participación deberá realizarse de forma respetuosa, cuidando la privacidad, la convivencia y el bienestar de las demás participantes.</p>
+
+        <p>No se permitirá utilizar la comunidad para realizar actividades ilícitas, compartir contenido ofensivo, acosar a otras personas, realizar publicidad no autorizada, divulgar información privada de otras alumnas o perjudicar el normal funcionamiento del espacio.</p>
+
+        <p>El incumplimiento grave de estas normas podrá dar lugar a medidas de moderación o a la retirada del acceso cuando resulte necesario, respetando los derechos que correspondan legalmente.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>7. Precio y modalidades de contratación</h2>
+
+        <p>Los precios de los planes de AED son los siguientes:</p>
+
+        <ul>
+          <li>Plan de 3 meses: <strong>580 €</strong>.</li>
+          <li>Plan de 6 meses: <strong>741 €</strong>.</li>
+          <li>Plan de 12 meses: <strong>1.400 €</strong>.</li>
+        </ul>
+
+        <p>Los precios y las condiciones económicas serán los comunicados a la persona interesada antes de formalizar la contratación.</p>
+
+        <p>La contratación está sujeta a una llamada individual de valoración previa. Esta llamada permite conocer la situación, las expectativas y el compromiso de la persona interesada, así como valorar si AED es adecuado para ella.</p>
+
+        <p>La realización de la llamada no garantiza la aceptación en el programa. AED podrá comunicar honestamente cuando considere que el acompañamiento no se ajusta a las necesidades o circunstancias de la persona interesada.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>8. Pago</h2>
+
+        <p>El pago del plan seleccionado se realizará mediante <strong>Wise</strong>, siguiendo las instrucciones facilitadas por AED una vez confirmada la aceptación de la alumna.</p>
+
+        <p>Los planes se abonan mediante un único pago por el importe total correspondiente a la modalidad elegida. No se ofrecen pagos fraccionados.</p>
+
+        <p>Los pagos realizados mediante Wise estarán sujetos también a las condiciones y políticas aplicables de dicha plataforma.</p>
+
+        <p>La alumna deberá comprobar que la transferencia se ha realizado correctamente y que el importe correspondiente ha llegado a su destino. Los posibles gastos o comisiones aplicados por entidades bancarias o proveedores externos deberán tenerse en cuenta para que se reciba el importe acordado.</p>
+
+        <p>El acceso a AED se facilitará una vez confirmado correctamente el pago.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>9. Duración, finalización y renovación</h2>
+
+        <p>La duración del acompañamiento dependerá del plan contratado: tres, seis o doce meses.</p>
+
+        <p>Una vez finalizado el periodo contratado, el acceso a la plataforma privada de Notion y a la comunidad de WhatsApp finalizará, salvo que se acuerde una renovación o una nueva modalidad de acompañamiento.</p>
+
+        <p>Al terminar su plan, la alumna podrá solicitar información sobre las posibilidades de continuidad que AED tenga disponibles en ese momento.</p>
+
+        <p>Los materiales que haya descargado legítimamente durante su periodo de acceso podrán conservarse para su uso personal, respetando las condiciones de propiedad intelectual establecidas en este documento.</p>
+
+        <p>La finalización del servicio tendrá lugar una vez transcurrido el periodo contratado, sin perjuicio de los derechos que correspondan legalmente a la persona consumidora.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>10. Derecho de desistimiento</h2>
+
+        <p>Cuando la contratación tenga la consideración de contrato a distancia con una persona consumidora, se aplicará el derecho de desistimiento reconocido por la legislación vigente, salvo que resulte aplicable alguna de las excepciones legalmente previstas.</p>
+
+        <p>Con carácter general, el plazo legal de desistimiento es de catorce días naturales desde la celebración del contrato de servicios.</p>
+
+        <p>Si la alumna solicita expresamente que la prestación del servicio comience durante dicho plazo, se aplicarán las condiciones y consecuencias previstas legalmente para ese supuesto.</p>
+
+        <p>En el caso del suministro de contenido digital que no se proporcione en soporte material, el derecho de desistimiento podrá quedar excluido cuando se cumplan los requisitos legalmente establecidos, incluidos el consentimiento expreso previo de la persona consumidora para iniciar la ejecución y el reconocimiento de la pérdida de dicho derecho cuando corresponda.</p>
+
+        <p>Cualquier ejercicio del derecho de desistimiento podrá comunicarse a:</p>
+
+        <p><a class="conditions-email" href="mailto:aquiestadiosbymara@hotmail.com">aquiestadiosbymara@hotmail.com</a></p>
+
+        <p>Las condiciones y efectos del desistimiento se aplicarán siempre de acuerdo con la normativa vigente en cada momento.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>11. Contenidos y propiedad intelectual</h2>
+
+        <p>Todos los contenidos incluidos en AED, incluyendo módulos formativos, vídeos, audios, meditaciones, mensajes canalizados, textos, documentos, ejercicios, prácticas, materiales descargables, diseños y demás recursos, son propiedad de Mara Triguero o se utilizan con autorización suficiente.</p>
+
+        <p>La contratación de AED únicamente concede a la alumna un derecho personal, limitado y no exclusivo de acceso y utilización de los contenidos para su propio proceso durante el periodo contratado.</p>
+
+        <p>La posibilidad de descargar determinados materiales no supone la cesión de sus derechos de propiedad intelectual ni autoriza su distribución o explotación por parte de la alumna.</p>
+
+        <p>Queda prohibido copiar, reproducir, distribuir, vender, publicar, compartir, ceder, modificar o explotar comercialmente los contenidos sin autorización expresa de la titular.</p>
+
+        <p>En particular, no está permitido compartir accesos, distribuir los materiales con terceras personas, grabar o difundir las clases sin autorización o poner los contenidos a disposición pública.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>12. Uso responsable y compromiso personal</h2>
+
+        <p>La alumna se compromete a utilizar los servicios, contenidos y recursos de AED de forma responsable y conforme a la legislación vigente.</p>
+
+        <p>AED proporciona formación, herramientas, ejercicios, prácticas y acompañamiento para apoyar un proceso personal y espiritual. Sin embargo, la aplicación de los contenidos y el compromiso con el propio proceso corresponden a cada alumna.</p>
+
+        <p>La participación en AED no garantiza resultados concretos ni idénticos para todas las personas. La evolución dependerá de las circunstancias, la implicación y las decisiones personales de cada participante.</p>
+
+        <p>No está permitido utilizar los espacios de AED para realizar actividades ilícitas, fraudulentas, discriminatorias, abusivas o que puedan perjudicar a otras participantes o a la propia comunidad.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>13. Naturaleza del acompañamiento</h2>
+
+        <p>Los contenidos, enseñanzas, prácticas y mentorías de AED tienen una finalidad formativa, espiritual y de desarrollo personal.</p>
+
+        <p>El acompañamiento se basa en la fe, la identidad, la relación con Dios, la transformación interior y el propósito, desde la perspectiva y el enfoque de AED.</p>
+
+        <p>Los servicios no constituyen atención médica, psicológica, psiquiátrica, jurídica, financiera ni otros servicios profesionales que requieran una habilitación específica.</p>
+
+        <p>AED no sustituye tratamientos médicos o psicológicos ni debe entenderse como una alternativa a la atención profesional especializada cuando esta resulte necesaria.</p>
+
+        <p>La alumna es responsable de valorar sus circunstancias personales y de buscar el asesoramiento profesional correspondiente cuando lo necesite.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>14. Modificaciones y disponibilidad del servicio</h2>
+
+        <p>AED podrá realizar cambios razonables en la organización, estructura, metodología o herramientas utilizadas para prestar los servicios, procurando mantener las características esenciales del plan contratado.</p>
+
+        <p>La programación de las mentorías podrá modificarse por motivos organizativos, técnicos o de fuerza mayor, procurando comunicar los cambios con antelación razonable y mantener el acompañamiento contratado.</p>
+
+        <p>Cuando una modificación afecte de forma sustancial a las condiciones contratadas, se actuará de acuerdo con la normativa aplicable y con los derechos que correspondan a la persona consumidora.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>15. Disponibilidad y causas ajenas</h2>
+
+        <p>AED procurará mantener disponibles los servicios contratados, pero no puede garantizar la ausencia absoluta de interrupciones derivadas de problemas técnicos, fallos de terceros, mantenimiento, incidencias de Internet o circunstancias de fuerza mayor.</p>
+
+        <p>El funcionamiento de plataformas externas como WhatsApp, Notion o las herramientas de videollamada puede depender de sus propios proveedores y condiciones de servicio.</p>
+
+        <p>Cuando una incidencia afecte de forma relevante a un servicio contratado, la titular procurará adoptar medidas razonables para restablecerlo o facilitar una alternativa cuando sea posible.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>16. Responsabilidad de la alumna</h2>
+
+        <p>La alumna será responsable de mantener la confidencialidad de sus credenciales de acceso y de comunicar cualquier acceso no autorizado del que tenga conocimiento.</p>
+
+        <p>También será responsable del uso que realice de los contenidos, materiales, comunidad y servicios puestos a su disposición.</p>
+
+        <p>La alumna se compromete a respetar la privacidad de las demás participantes y a no divulgar información personal o confidencial conocida a través de la comunidad o de las sesiones de acompañamiento.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>17. Atención, reclamaciones y protección de datos</h2>
+
+        <p>Para cualquier consulta, incidencia o reclamación relacionada con los servicios contratados, la alumna podrá ponerse en contacto con Mara Triguero mediante:</p>
+
+        <p><a class="conditions-email" href="mailto:aquiestadiosbymara@hotmail.com">aquiestadiosbymara@hotmail.com</a></p>
+
+        <p>Las comunicaciones serán atendidas de forma razonable y conforme a la normativa aplicable.</p>
+
+        <p>El tratamiento de los datos personales relacionados con la contratación y utilización de los servicios se realizará conforme a la Política de Privacidad de AED Mujeres de Alto Valor.</p>
+
+        <p>La alumna podrá consultar dicha política para conocer las finalidades del tratamiento, las bases jurídicas y los derechos que le corresponden.</p>
+      </section>
+
+      <section class="conditions-section">
+        <h2>18. Legislación aplicable y modificaciones</h2>
+
+        <p>Las presentes Condiciones del Servicio se regirán por la legislación española, sin perjuicio de las normas imperativas de protección de consumidores que resulten aplicables.</p>
+
+        <p>En caso de conflicto, serán competentes los órganos jurisdiccionales que correspondan conforme a la normativa aplicable.</p>
+
+        <p>AED podrá actualizar estas Condiciones del Servicio cuando sea necesario para adaptarlas a cambios legales, técnicos, organizativos o a modificaciones de los servicios ofrecidos.</p>
+
+        <p>Las condiciones aplicables a cada contratación serán las que hayan sido puestas a disposición y aceptadas por la alumna en el momento de contratar, sin perjuicio de las modificaciones que legalmente puedan resultar aplicables.</p>
+      </section>
+
+      <div class="conditions-closing">
+        <p>Gracias por formar parte de AED Mujeres de Alto Valor.</p>
+        <a class="conditions-home" href="index.html">Volver al inicio</a>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
+
